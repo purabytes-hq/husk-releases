@@ -4,6 +4,17 @@
         <title>Husk</title>
         <language>en</language>
         <item>
+            <title>0.1.1</title>
+            <pubDate>Tue, 22 Dec 2026 03:09:11 +0000</pubDate>
+            <sparkle:version>2</sparkle:version>
+            <sparkle:shortVersionString>0.1.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/purabytes-hq/husk-releases/releases/download/v0.1.1/Husk-0.1.1.zip"
+                       length="1851577"
+                       type="application/octet-stream"
+                       sparkle:edSignature="m5dCCtB8HOr1Mwoow2BFPA135KENFmfzrSh7Hv/tM8rW1Y+3Tj/WEbaO+g4pOFSgcNR/a3aWDnexCageoLkoAA=="/>
+        </item>
+        <item>
             <title>0.1.0</title>
             <pubDate>Tue, 22 Dec 2026 03:02:59 +0000</pubDate>
             <sparkle:version>1</sparkle:version>
